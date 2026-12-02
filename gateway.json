@@ -119,6 +119,11 @@
     "ismaintain": false
   },
   "0.6.69": {
+    "environment": "production",
+    "status": "ok",
+    "ismaintain": false
+  },
+  "0.6.70": {
     "environment": "alpha",
     "status": "ok",
     "ismaintain": false
