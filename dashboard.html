@@ -89,10 +89,13 @@ const STATUSES = [
   { value: "need_update", label: "Need Update" },
 ];
 
+// Repo 已從 DNLiou 移轉到組織；舊的 localStorage 設定自動改成新 owner
+if (localStorage.getItem("gw_owner") === "DNLiou") localStorage.setItem("gw_owner", "Hypercreative-Co-Ltd");
+
 let state = {
   step: "login",
   token:    localStorage.getItem("gw_token") || "",
-  owner:    localStorage.getItem("gw_owner") || "DNLiou",
+  owner:    localStorage.getItem("gw_owner") || "Hypercreative-Co-Ltd",
   repo:     localStorage.getItem("gw_repo")  || "danceguru-gateway",
   filePath: "gateway.json",
   sha: null,
