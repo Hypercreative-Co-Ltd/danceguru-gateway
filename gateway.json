@@ -127,5 +127,10 @@
     "environment": "alpha",
     "status": "ok",
     "ismaintain": false
+  },
+  "0.6.71": {
+    "environment": "alpha",
+    "status": "ok",
+    "ismaintain": false
   }
 }
