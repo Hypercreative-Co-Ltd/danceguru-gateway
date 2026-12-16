@@ -115,13 +115,13 @@
   },
   "0.6.68": {
     "environment": "production",
-    "status": "ok",
-    "ismaintain": false
+    "status": "maintenance",
+    "ismaintain": true
   },
   "0.6.69": {
     "environment": "production",
-    "status": "ok",
-    "ismaintain": false
+    "status": "maintenance",
+    "ismaintain": true
   },
   "0.6.70": {
     "environment": "production",
